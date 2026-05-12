@@ -12,7 +12,7 @@ The meeting room was filled with a mouthwatering aroma. The group was already ha
 
 "Mr. Shadowfate has been advising us in crafting our first communication. He seems strangely comfortable being elusive while still delivering the message," Xi complimented him.
 
-"Awww, shucks. I knew my years of detective work were good for something!" Dameon joked.
+"Awww, shucks. I knew my years of detective work would be good for something!" Dameon joked.
 
 Chu decided that getting a straight answer out of that joker could wait until after dinner.
 
@@ -20,7 +20,7 @@ After dinner, Dameon shared the result of the afternoon brainstorming session.
 
 :warning: _Attention All Citizens!_ :warning:
 
-_We would like to inform you of upcoming reforms to our city government. We shall be posting announcements here, on The Board, to facilitate easy communication with all residents of the city. Please check it at least once a week._
+_We would like to inform you of upcoming reforms to our city government. We shall be posting announcements here, on The Board, to facilitate communication with all residents of the city. Please check it at least once a week._
 
 _Baron Bun has encountered a different city that he felt was worthy of his grand presence, and has left Bronze Bastion in the capable hands of its senior leadership team. As a result, Captain Chu and Head Mage Xi will be leading a small team working to improve the lives of everyone in the Mystic Meadows region. Please stay tuned for more announcements regarding these improvements._
 

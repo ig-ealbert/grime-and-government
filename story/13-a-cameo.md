@@ -6,7 +6,7 @@
 
 "I know Bones thinks he's pretty smart, but the goblins who didn't run at all might be smarter. Did you ever think you had it all backwards? He's trying to educate the goblins, but it sounds like they know what they're doing and they're getting along just fine."
 
-"Some more education couldn't hurt, right? I don't think the church would send me to do something harmful. Plus, if Bones learns to regret his decision, he can just dissolve the government and undo all of the new legislation. None of it is binding until he learns to write it down, which might never happen."
+"Some formal education couldn't hurt, right? I don't think the church would send me to do something harmful. Plus, if Bones learns to regret his decision, he can just dissolve the government and undo all of the new legislation. None of it is binding until he learns to write it down, which might never happen."
 
 "Plus, no one really intelligent runs for public office," Dameon remarked.
 
@@ -28,7 +28,7 @@
 
 "I should report back in to the High Priest and collect my pay for the job. Would you like to meet at Bob's cafe for dinner after that?"
 
-"Yes, I'd love an excuse to see Kei. She's so cute," Dameon admitted, while getting internally angry at Bob again.
+"Yes, I'd love an excuse to see Kei. She's so cute," Dameon admitted, while remembering his jealousy of Bob.
 
 "Isn't she though? I'd love to pet her, but I know that would be very racist. It's just so hard keeping my hands off of her whenever I see her!" Luz exclaimed.
 
@@ -44,7 +44,7 @@ _Return to Central City_
 
 _Two nights only_
 
-He and Luz could both use some laughter, given their roles in shaping the future of two regions. It was hard to think that everything would go smoothly, but they did the best that they could, and hopefully it would all work out.
+He and Luz could both use some laughter, given their serious roles in shaping the future of two regions. It was hard to think that everything would go smoothly, but they did the best that they could, and hopefully it would all work out.
 
 Dameon sat down at a table for two, and Kei was right on time.
 

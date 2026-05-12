@@ -24,7 +24,7 @@
 
 "WHAT????" Dameon stumbled slightly in surprise, recovering only as he placed a hand on the wall of the office. "How could they not find out? How can you keep something like that a secret?"
 
-"Mr. Shadowfate, recall that our culture is quite different than yours. The people here are used to strict government control. They don't question things, or they disappear, as you encountered with the Shin family. No one has noticed because to them, nothing has changed, and no one asks. We do want to tell them, and we need your help in spinning a tale, not a tail, to explain the changes we are planning to the government. The Shins have been extremely helpful behind the scenes here, and while we aren't ready with everything quite yet, we do need help with planning. That's where you come in."
+"Mr. Shadowfate, recall that our culture is quite different than yours. The people here are used to strict government control. They don't question things, or they disappear, as you encountered with the Shin family. No one has noticed because to them, nothing has changed, and no one asks. We do want to tell them, and we need your help in spinning a tale, not a tail, to explain the changes we are planning to the government. The Shins have been extremely helpful behind the scenes here, and while we have made progress, we do need help with planning. That's where you come in."
 
 "If I understand you correctly," Dameon started, still bracing himself with a hand on the wall, "you want me to be your marketing strategist. Your public relations guru. Your communications manager. Me????"
 

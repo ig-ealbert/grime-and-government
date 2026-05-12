@@ -18,7 +18,7 @@ Dameon and Luz prepared the meal together and shared it with Professor Rong. The
 
 "I hope to be back tonight, but it depends on what happens in the Cliffs. See you soon, Dameon. Professor, if you'll follow me, I'll lead the way," Luz explained.
 
-The cleric and the professor set off for the nearest portal, as Dameon cleaned up the kitchen. This time, he wasn't worried about Luz not coming back safely. Wrench popped into his mind. She was going to the Cavernous Cliffs too, wasn't she? And she was even more dangerous than the Baron, right? Oh no...
+The cleric and the professor set off for the nearest portal, as Dameon cleaned up the kitchen. This time, he wasn't worried about Luz not coming back safely. Wrench popped into his mind. She was going to the Cavernous Cliffs too, at his suggestion. And she was even more dangerous than the Baron, right? Why did he mention that??? Oh no...
 
 Luz and Professor Rong arrived in the Dusty Desert and made their way into the caves of Cavernous Cliffs. Bones wasn't there to greet them, as he didn't know they were coming back so soon. They asked around as to his whereabouts and were directed to a large clearing just outside of a different exit from the caves.
 
@@ -38,7 +38,7 @@ Luz and Professor Rong arrived in the Dusty Desert and made their way into the c
 
 There was already a crowd forming, as the commotion in the ampitheatre was drawing onlookers. Luz and Professor Rong took their seats and waited as the preparations were finished. The benches were packed by the time they were ready to start.
 
-"Good afternoon everyone, and welcome to the first official debate and election of Cavernous Cliffs... or... at least the first as far as we know, which isn't very far. My name is Bones and I'll be your announcer for today. As you know, we'll have our candidates present their ideas, and they will be judged on the audience reaction. The top candidate for each of the three positions will win it! Now to start, I'd like to ask all of the candidates to come up on stage."
+"Good afternoon everyone, and welcome to the first official debate and election of Cavernous Cliffs... or... at least the first as far as we know, which isn't very far. My name is Bones and I'll be your announcer for today. As you know, our goal today is to elect three leaders to help bring Cavernous Cliffs into a SHINY future. We'll have our candidates present their ideas, and they will be judged based on the audience's reaction. The top candidate for each of the three positions will win it! Now to start, I'd like to ask all of the candidates to come up on stage."
 
 Luz was impressed with the magical audio sound system. At least there was a mage here, or perhaps in the past, who knew what they were doing. Every word was loud and clear, but not deafeningly loud, like a certain MegaVoice invention she had heard about.
 
@@ -48,7 +48,7 @@ Two goblins seated in the front row eagerly sprinted up to the stage. The rest o
 
 "Okay then, let's start with the first candidate. Introduce yourself, tell the audience which position you are running for, and then propose some ideas!" Bones stepped away from the podium and allowed one of the others to take his place.
 
-"Ummm... hello? My name is Skull. Officially Numb Skull, but that's a long name and I don't get it. Skull is fine. I'm here to become the first Head of Daily Affairs. It will be my job to ensure that all of us goblins are healthy and happy. I want to make every Friday night an official holiday with a big party right here in this theatre! That's my big idea. I'll make it happen."
+"Ummm... hello? My name is Skull. Officially Numb Skull, but that's a long name and I don't get it. Skull is fine. I'm here to become the first Head of Daily Affairs. It will be my job to ensure that all of us goblins are healthy and happy. To that end, I want to make every Friday night an official holiday with a big party right here in this theatre! That's my big idea. I'll make it happen."
 
 The crowd erupted with applause and cheering at the party proposal. Skull was no numbskull, despite his name. He knew how what the people wanted. He bowed and left the podium.
 
@@ -132,7 +132,7 @@ As Luz and Wrench entered the library, they could hear the ongoing discussion.
 
 "Well now I'm the Head of Education, so you'd better be respectful to an important government official."
 
-"You're in charge here? Great! I've got this amazing idea about a new explosive device for the mines! And while I was there demoing it, I noticed there were these big pools of water, and I had a new idea. What if you dug underneath these pools and added a heating element there? In Mecha Mountains we have lots of thermal energy from lava, but I could come up with something mechanical for you. If you heat the pools, you'd get hot springs, and they'd attract lots of tourists! Plus it would make for a great place for you goblins to relax, not to mention get a bit cleaner." Wrench mimed recoiling at the stench.
+"You're in charge here? Great! I've got this amazing idea for a new explosive device for the mines! And while I was there demoing it, I noticed there were these big pools of water, and I had a new idea. What if you dug underneath these pools and added a heating element there? In Mecha Mountains we have lots of thermal energy from lava, but I could come up with something mechanical for you. If you heat the pools, you'd get hot springs, and they'd attract lots of tourists! Plus it would make for a great place for you goblins to relax, not to mention get a bit cleaner." Wrench mimed recoiling at the stench.
 
 "That second idea ya got there is actually pretty smart, or at least I think that's what smart sounds like. I'll get ya in touch with Skull, our Head of Daily Affairs. I think he'll be pretty interested in this hot spring idea. Let me go get him."
 

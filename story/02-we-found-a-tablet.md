@@ -4,7 +4,7 @@
 
 "I didn't sign up with the church to be a cook," Luz responded curtly. "I'm a cleric, and I'm here to help people. Can we focus on that?"
 
-"Right on, man. You're direct as always, Luz Brightmend. Gotta respect that. Ok then, let's get straight to the protein, errr... point," the High Priest corrected himself as he worked his way through the omlette Luz brought. "The goblins of Cavernous Cliffs have found a historical artifact that they believe is very important to their people. We aren't sure what it's about, as we haven't seen it, but that's why we're sending you. They need someone to help them decipher it and figure out what to do with its great teachings. I know you're up to the task, given your... expertise in intercultural relations."
+"Right on, man. You're direct as always, Luz Brightmend. Gotta respect that. Okay then, let's get straight to the protein, errr... point," the High Priest corrected himself as he worked his way through the omlette Luz brought. "The goblins of Cavernous Cliffs have found a historical artifact that they believe is very important to their people. We aren't sure what it's about, as we haven't seen it, but that's why we're sending you. They need someone to help them decipher it and figure out what to do with its great teachings. I know you're up to the task, given your... expertise in intercultural relations."
 
 "So now you're saying that my two years of being held hostage in Bronze Bastion gives me expertise in deciphering artifacts? You must have been up quite early preparing that narrative."
 
@@ -16,7 +16,7 @@
 
 "This meeting could have been a letter. I'm off then."
 
-Luz swiftly turned around and left the inner chamber of the church in Central City. She felt as if the High Priest was a little aloof at times, but he certainly did respond well when accosted. The goblins also responded well to direct communication, so this mission was going to align well with her personality. It was just a matter of a portal trip to get this started.
+Luz swiftly turned around and left the inner chamber of the church in Central City. She felt as if the High Priest was a little aloof at times, but he certainly did respond well when accosted. The goblins also responded well to direct communication, so this mission was going to align perfectly with her personality. It was just a matter of a portal trip to get this started.
 
 Central City was well connected to its neighboring regions. The portal system was a combination of magical and physical engineering. The portals were built into existing structures and allowed the user to choose a destination, magically teleporting them there in seconds. It was an extremely convenient feature of modern society.
 
@@ -70,7 +70,7 @@ Luz saw what seemed to be a wall-to-wall bookshelf, empty of course. It did not 
 
 "That whole expert thing was completely made up by the High Priest. I won't apologize for him, but I will explain what he meant. I spent two years as a prisoner in Bronze Bastion, across the Shining Sea east of Central City. For some reason, he thinks that means I'm an expert now in intercultural relations. I rolled my eyes at that too."
 
-"Maybe I shoulda asked the trolls for help instead," Bones pondered.
+"Maybe I shoulda asked the trolls for help instead," Bones pondered out loud.
 
 "Regardless of the claims made by the church, I am honestly looking to help you, and I wasn't aware of the literacy level of the goblins. Would you like me to read it for you?"
 

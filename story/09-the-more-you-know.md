@@ -10,7 +10,7 @@ By the time Dameon had awoken enough to join the others, they were already in fu
 
 "The more you know," Dameon commented nonchalantly. "Did they post anything yet?"
 
-"Not yet, but we have a plan for that too," Xi nodded in the direction of the Shins. "What better way to show that it's ok to publicly post your ideas than to seed one? Then we immediately implement it, and show that we are listening. Makes us look good, but also encourages people to participate in society."
+"Not yet, but we have a plan for that too," Xi nodded in the direction of the Shins. "What better way to show that it's ok to publicly post your ideas than to seed one? Then we immediately implement it, and show that we are listening. Makes us look good, and also encourages people to participate in society."
 
 "Sneaky, I like it!" Dameon joked. "What is the seed?"
 

@@ -1,12 +1,12 @@
 # Chapter 1 - Our Heroes Are Summoned
 
-"You're really feeling ready to leave again? After what happened last time?" Dameon leaned slightly closer to his wife Luz, as they shared a dinner at Bob's cafe.
+"You're really feeling ready to leave again? After what happened last time?" Dameon leaned slightly closer to his fiance Luz, as they shared a dinner at Bob's cafe.
 
 "Yes, I am ready. And don't worry, I grilled the High Priest about safety assurances. He's usually so relaxed, but I think he broke a sweat when I brought it up. You know, in my usual threatening manner." Luz grinned at the recollection of her 'conversation' with the High Priest.
 
 "How did he respond?" Dameon inquired.
 
-"He's already briefed Mayor Puleesidoo on the mission. There will be no secrecy this time. After all, the goblins were the ones who requested help from Central City. And you know where I'll be, so if worst comes to worst, you can come and rescue me again!" Luz cheerfully replied. Dameon reset his posture and leaned back slightly in his chair.
+"He's already briefed Mayor Puleesidoo on the mission. There will be no secrecy this time. After all, the goblins were the ones who requested help from Central City. And you know where I'll be, so if worst comes to worst, you can come and rescue me again!" Luz replied cheerfully. Dameon reset his posture and leaned back slightly in his chair.
 
 "You know I'll be away as well, in Bronze Bastion. You really think I'm going to have intel delivered to me about your situation? You know how information is 'restricted' there. You lived through it!"
 
@@ -46,7 +46,7 @@ Dameon's face turned red with either embarrasment or anger. "I'll be back soon, 
 
 "Bob's a much better match for her than you are. He's just as bright and positive as she is. If anything, I'd give him the credit for her nature."
 
-"I see why we have only been engaged for 3 years, never married."
+"I see why we have only been engaged for three years, never married."
 
 "Well I was kidnapped and held against my will for two of those years in the region you're about to visit. And I know you love my teasing. It's so easy with you."
 

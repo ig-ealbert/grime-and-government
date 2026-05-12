@@ -26,15 +26,17 @@ _Decisions are made on the fly by those lucky enough to be in the right place at
 
 _To start, there should be at least 3 leaders chosen._
 
-_1. One will run a Department of Daily Affairs, ensuring that goblin life is sustainable, healthy, and enjoyable. Anything threatening these tenents should be brought up to that leader._
+_1. One will run a Department of Daily Affairs, ensuring that goblin life is sustainable, healthy, and enjoyable. Anything threatening these tenets should be brought up to that leader._
+
 _2. One will run a Department of Safety, ensuring that goblins are protected from both other goblins, as well as any external threats that may arise. Any issues related to safety or violence should be brought up to that leader._
+
 _3. One will run a Department of Education, ensuring that all goblins have access to learning and literacy programs. Any concerns about intellectual development should be brought up to that leader. Proposal 3 covers this in more detail._
 
 _These leaders will share responsibility for the community as a whole. Everyone should work together to ensure the best outcomes for everyone._
 
-_Anyone wishing to take these leadership positions should be given a public opportunity to present their ideas and goals. Then the citizens would be allowed to vote - to choose which ones they think should have these assignments. This allows goblins to feel empowered to choose their leadership. There should be a sort of time duration for these assignments, after which new leadership can be chosen. That will be left up to the people to decide._
+_Anyone wishing to take these leadership positions should be given a public opportunity to present their ideas and goals. Then the citizens would be allowed to vote - to choose which ones they think should have these assignments. This allows goblins to feel empowered to choose their leadership. There should be a set time duration for these assignments, after which new leadership can be chosen. That will be left up to the people to decide._
 
-_Be aware that these positions give the chosen leaders great responsibility, which is not to be taken lightly. They must be aware of the many happenings in the Cavernous Cliffs and beyond, as well as the concerns of their people. It is not power - it is duty._
+_Be aware that these positions give the chosen leaders great responsibility, which is not to be taken lightly. They must be aware of the many happenings in the Cavernous Cliffs and beyond, and listen to and act upon the concerns of their people. It is not power - it is duty._
 
 _**Proposal 3** - An Education System_
 

@@ -22,7 +22,7 @@ The Department of Administration looked much the same as the last time he saw it
 
 "A bull it in board? What are you talking about?" Chu demanded.
 
-"A bulletin board is a place where people can post information about upcoming events. It's a physical board, usually made of a wood trim and a cork surface, so that various posters or flyers can be affixed to display the information. Preferably it would be placed in an area with high foot traffic so that everyone can see it."
+"A bulletin board is a place where people can post information about upcoming events. It's a physical board, usually made of a wood trim and a cork surface, so that various posters or flyers can be affixed to display important information. Preferably it would be placed in an area with high foot traffic so that everyone can see it."
 
 "We'll have to rename the concept, but that sure beats the magical sound system idea," Chu conceded.
 
@@ -34,7 +34,7 @@ The Department of Administration looked much the same as the last time he saw it
 
 "Simple enough that you could provide us with blueprints?" Chu asked.
 
-"If you're ok with the blueprints looking like a child drew them, then yes. Art has never been my strong suit. But I can give you the general idea of what it looks like and how to make it."
+"If you're ok with the blueprints looking like a child drew them, then yes. Art has never been my strong suit. But I can give you a general idea of what it looks like and how to make it."
 
 "Good enough for government work, as they say," Xi smiled.
 
@@ -48,7 +48,7 @@ The Department of Administration looked much the same as the last time he saw it
 
 "...That will work. Everyone goes to the Department of Distributions weekly. Thank you, Mr. Shin. Dameon, get to work on creating that blueprint," Chu commanded.
 
-Dameon was handed a pencil and paper, and Chu got up from her seat at the desk in order to allow Dameon to start drawing. A few minutes later, Dameon stretched and signaled for Chu to come over.
+Dameon was handed a pencil and paper, and Chu pulled out a chair for Dameon at the table, indicating he should start drawing. A few minutes later, Dameon stretched and signaled for Chu to come over.
 
 "Please don't make fun of me. I get way too much of that from Luz, so I've met my quota already. Is this understandable? Can it be built?"
 

@@ -14,15 +14,15 @@
 
 "Deal."
 
-"Well, it was... funny in a completely not funny way. You remember that dead dragon that was carried out of the caves a while back? Well, it had been there for longer than anyone could remember, and so the discovery of the room it had been living in was the catalyst for the job. Bones, the goblin who had contacted the church, had found a tablet installed in the wall. The goblins had, of course, tried to loot it, but it seemed to be magically affixed. The basic ask was for me to read it to them."
+"Well, it was... funny, in a completely not funny way. You remember that dead dragon that was carried out of the caves a while back? It had been there for longer than anyone could remember, and so the discovery of the room it had been living in was the catalyst for the job. Bones, the goblin who had contacted the church, had found a tablet installed in the wall. The goblins had, of course, tried to loot it, but it seemed to be magically affixed. The basic ask was for me to read it to them."
 
 "Wait, seriously? They can't... err... read?"
 
-"Pretty impressive when you see how far they've come as a generally peaceful society. But in short, yes. The tablet was a message from a goblin king of ages past, designating the room as a library, and emphasizing the importance of learning and knowledge. You can imagine the culture shock Bones felt. They used to be like that."
+"Pretty impressive when you see how far they've come as a generally peaceful society. But in short, pun intended, yes. The tablet was a message from a goblin king of ages past, designating the room as a library, and emphasizing the importance of learning and knowledge. You can imagine the culture shock Bones felt. They used to be literate."
 
-"So what of the library?"
+"What was the state of the library itself?"
 
-"The goblins had raided it, taken every book off the shelves, even though they can't read. An empty library is a good summary for their educational system. It's non-existent."
+"Once the dragon was out of there, the goblins raided it, taking every book off the shelves, even though they can't read. An empty library is a good summary for their educational system. It's non-existent."
 
 "You said reading the tablet was the preliminary ask. Sounds like they wanted you to do more."
 
@@ -64,7 +64,7 @@ Dameon mimed putting on a hat. "They made me wear this wonderful marketing cap! 
 
 "What sort of messages?"
 
-"To start, they wanted to encourage people to contribute to The Board without fear of reprisal, as you know what had happened to Mr. and Mrs. Shin when they publicly shared their ideas during the Bun era. So we decided to 'seed' the board with ideas that were already in motion, so we could show that the new leadership cares about what the people say and takes action on the feedback. So we wrote those documents, as well as two others involving manufacturing and the library. People will see improvements, and hopefully start participating in shaping their own future."
+"To start, they wanted to encourage people to contribute to The Board without fear of reprisal, as you know what had happened to Mr. and Mrs. Shin when they publicly shared their ideas during the Bun era. So we decided to 'seed' the board with ideas that were already in motion, so we could show that the new leadership cares about what the people say and takes action on the feedback. They had me write those documents, as well as two others involving manufacturing and the library. People will see improvements, and hopefully start participating in shaping their own future."
 
 "No disastrous run-ins with that gnome?"
 

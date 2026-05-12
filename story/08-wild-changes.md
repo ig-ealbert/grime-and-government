@@ -2,13 +2,13 @@
 
 "I certainly like the idea of three leaders," Bones started, after hearing the proposals read to him by Luz. "It's an easy way for me to be in charge, but have less responsibility. Perfect."
 
-"It was more in hopes of focusing responsibility, and hopefully the leader is knowledgeable in that field," Luz corrected Bones. "It also prevents one leader from doing harmful actions, as the other two can either talk some sense into them, or if necessary, hit them over the head a few times."
+"It was more in hopes of focusing responsibility, and selecting a leader who is knowledgeable in that field," Luz corrected Bones. "It also prevents one leader from doing harmful actions, as the other two can either talk some sense into them, or if necessary, hit them over the head a few times."
 
 "Now as for this law thing, it sounds like just putting common sense into writing? That's easy enough."
 
 "Pretty much. This way, if there's any sort of disagreement about what is allowed, there's a single source of truth to determine the rules."
 
-"I don't know about you religious folk with the church, but goblins understand there is no such thing as truth. Everyone has their own truth. But when you're trying to work out conflicts between two goblins, it does make sense to have something to get them to shut up. Ok, no issues there. That can be done a bit later, as no one knows how to write them down. And the leadership team should decide on them, so that needs to come first."
+"I don't know about you religious folk with the church, but goblins understand there is no such thing as truth. Everyone has their own truth. But when you're trying to work out conflicts between two goblins, it does make sense to have something 'official' to get them to shut up. Ok, no issues there. That can be done a bit later, as no one knows how to write them down yet. And the leadership team should decide on them, so that needs to come first."
 
 "That's fair. What do you think about the education proposal?" Luz asked hopefully.
 
