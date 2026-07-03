@@ -4,11 +4,11 @@
 
 "It was more in hopes of focusing responsibility, and selecting a leader who is knowledgeable in that field," Luz corrected Bones. "It also prevents one leader from doing harmful actions, as the other two can either talk some sense into them, or if necessary, hit them over the head a few times."
 
-"Now as for this law thing, it sounds like just putting common sense into writing? That's easy enough."
+"Now as for this law thing, it sounds like just putting common sense into writing? That'll be easy enough once we learn to write."
 
 "Pretty much. This way, if there's any sort of disagreement about what is allowed, there's a single source of truth to determine the rules."
 
-"I don't know about you religious folk with the church, but goblins understand there is no such thing as truth. Everyone has their own truth. But when you're trying to work out conflicts between two goblins, it does make sense to have something 'official' to get them to shut up. Ok, no issues there. That can be done a bit later, as no one knows how to write them down yet. And the leadership team should decide on them, so that needs to come first."
+"I don't know about you religious folks with the church, but goblins understand there is no such thing as truth. Everyone has their own truth. But when you're trying to work out conflicts between two goblins, it does make sense to have something 'official' to get them to shut up. Ok, no issues there. That can be done a bit later, as no one knows how to write yet. And the leadership team should decide on these rules, so that needs to come first."
 
 "That's fair. What do you think about the education proposal?" Luz asked hopefully.
 
@@ -40,7 +40,7 @@ Luz grinned, as her persuasive skills were as strong as ever. The trick was to h
 
 "As you mentioned in your proposal, we'll need help with that too. Can you check with the church to see if someone there would be willing to serve as our first teacher? I mean, we gotta gauge interest first, but assuming there is some, we'd need to have a teacher ready to go."
 
-"Yes, I can do that. It sounds like we should flesh out the leadership idea first, and then I can return to Central City and confirm the assistance requests with them. I think they'll be happy to lend a teacher to your cause."
+"Yes, I can do that. It sounds like we should flesh out the leadership idea first, and then I can return to Central City and confirm the assistance requests with them. I think they'll be happy to lend a teacher to your cause." Luz breathed a sigh of relief, knowing that since Bones asked for an official teacher, she wouldn't be sent on a long term assignment here.
 
 "All right, then let's get to work on this leadership thing. Explain it to me again?"
 

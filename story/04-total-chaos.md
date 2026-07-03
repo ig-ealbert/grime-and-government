@@ -34,7 +34,7 @@
 
 "Oh dear."
 
-Bones placed the torch back on its wall slot, and led Luz out of the library room and through the network of tunnels. They meandered incomprehensibly, at least to a human. Bones sure seemed to know where he was going, thankfully. After about fifteen minutes, Luz noticed it was getting brighter.
+Bones led Luz out of the library room and through the network of tunnels. Luz's light spell was still active, so she could see where they were going, even if she felt completely lost in the meandering tunnels. Bones seemed to know the way, thankfully. After about fifteen minutes, Luz noticed it was getting brighter.
 
 "We're almost there. You're gonna need to shield your eyes once we step outside," Bones advised.
 

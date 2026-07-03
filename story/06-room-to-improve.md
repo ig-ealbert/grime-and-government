@@ -1,5 +1,35 @@
 # Chapter 6 - Room to Improve
 
+"Where do I even begin?" Luz thought to herself, as she sat down to plan out her proposal for goblin governance.
+
+On the one hand, it was kind of nice having a neighboring region where the populace was generally too stupid to do anything unusual. She certainly felt safer here than in Bronze Bastion, as long as she stayed away from the mines. On the other hand, the populace likely needed some protection from their own stupidity. A properly run government could go a long way to helping with that.
+
+Luz decided to focus on the aspects that could really help the goblin society. After all, adding government without a guiding mission would just be installing bureaucracy, right?
+
+Education was a no-brainer, literally. Reading and writing would only help the goblins, and they might then be able to read the books they had looted from the library! Math would help them economically, to ensure that their trades were fair, and their operations were efficient. Maybe it would get them to reconsider the pickaxe as a mining solution. No sense in getting too hopeful with this group.
+
+Bones had mentioned that the goblins don't have too many riots, which meant safety wasn't much of a concern outside o the mines. It wouldn't hurt to formally put someone in charge of keeping the peace, just in case there was another major event, or even simply to handle the minor scuffles over loot. Although, given the goblin cowardice, wouldn't the security leader run away in any dangerous situation? Typical government lackies, good enough.
+
+They could start with something a bit more relatable, like ensuring that the day-to-day experience was a pleasant one for the common goblin. That would be an easy way for those in charge to gain trust, even if it meant not doing very much, as things seemed relatively stable outside of the mines. The goblins could then decide what needed to change and why. It didn't make sense for an outsider to decide these things for them. The goblins would need to choose their own leadership, or more likely, given their submissive tendencies, their own useless figureheads.
+
+On the subject of useless figureheads, why did Bones want to become king? He clearly never wore a crown to feel the weight of it. While the choice of leadership would be up to the goblins themselves, would they be smart enough to choose a decent leader given their lack of education? Getting them to be intelligent enough to make good choices in government would take a long time, and was outside of the scope of the job requested by Bones. She had to make sure that the proposal emphasized the unfun parts of a government job - that it was much more responsibility than power. Maybe that would make him think twice about a power grab.
+
+Now as for how to ensure that everyone in the society is on the same page, that would be very difficult without a literate populace. Luz already dreaded the thought of reading her proposals to Bones, since he couldn't read them himself. Whatever rules were decided by the goblins would need to be written down to become official. Luz just hoped that she wasn't around for that, as she didn't sign up for this to become a scribe and a reader.
+
+"Hey Luz, I brought you some dinner from our cook! And I found some bedding for you too." Bones shouted to Luz from the doorway to the library.
+
+"Thanks Bones. Perfect timing. You can set the meal down over there, and I'll take the bedding if you don't mind. I can set it up myself."
+
+"That's what I like to hear. Less for me to do. Anything else for tonight?"
+
+"That will be all, Bones. I was just about to get started writing the proposal."
+
+"Great! Then I look forward to hearing what you come up with tomorrow."
+
+Bones set the meal down where Luz had indicated and handed over the bedding. Once the handoff was finished, he bolted out of the room like he wanted nothing to do with thinking or writing. Given Luz's thoughts about escaping the Cavernous Cliffs before more work was given to her, she understood his speedy departure.
+
+Luz composed the bedding on the other side of the room from where she'd be writing. Best to not fall asleep while working. She then inspected the meal to ensure the cook was at least smart enough to not kill her, and decided that, while simple, it was good enough and nowhere near as dangerous as the mines. After a short dinner break, she started to write the proposal.
+
 ## Total Chaos - And A Path Forward
 
 ### A Governance Proposal by Luz Brightmend
@@ -54,4 +84,4 @@ _Please note that these proposals are subject to change and feedback from the go
 
 Luz stretched as she put down the pen. She was particularly proud of the badge idea, as it showed that she understood the desire for goblins to have shiny things to differentiate themselves. If they became well educated, they would have all sorts of ideas of their own with which to stand out. The thought was simultaneously terrifying and hopeful.
 
-With a big yawn, she fashioned the bedding that Bones had provided into something reasonably comfortable, and turned in for the night. Tomorrow was going to be a crazy day presenting her proposals to Bones, and handling whatever reactions it incurred.
+With a big yawn, she laid down on the simple bedding and turned in for the night. Tomorrow was going to be a crazy day presenting her proposals to Bones, and handling whatever reactions it incurred.

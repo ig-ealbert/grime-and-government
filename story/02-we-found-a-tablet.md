@@ -2,7 +2,7 @@
 
 "Hey man, so good to see you," the High Priest began. "And you even brought me breakfast! We need to give you more assignments so you can bring snacks."
 
-"I didn't sign up with the church to be a cook," Luz responded curtly. "I'm a cleric, and I'm here to help people. Can we focus on that?"
+"I didn't sign up with the church to be a cook," Luz responded curtly. "I'm a cleric, and I'm here to help people. Can we focus on that? You're supposed to give me the specifics on the job in Cavernous Cliffs."
 
 "Right on, man. You're direct as always, Luz Brightmend. Gotta respect that. Okay then, let's get straight to the protein, errr... point," the High Priest corrected himself as he worked his way through the omlette Luz brought. "The goblins of Cavernous Cliffs have found a historical artifact that they believe is very important to their people. We aren't sure what it's about, as we haven't seen it, but that's why we're sending you. They need someone to help them decipher it and figure out what to do with its great teachings. I know you're up to the task, given your... expertise in intercultural relations."
 
@@ -44,9 +44,9 @@ As they wound through the passages, Luz felt quite lost. Best to stay close to B
 
 "I see. I'm grateful that we had such good timing today," Luz commented sarcastically.
 
-"Yep, and it's particularly good because you're gonna want to see this room in all its glory. The less ransacking goblins, the better."
+"Yep, and it's particularly good because you're gonna want to see this room in all its glory. Can you cast a light spell? Goblins have good low light vision, but a human is gonna need some illumination."
 
-Bones took one of the torches down from the wall, and led Luz into the room. They ventured as deep into the room as they could go. The torchlight illumined a part of the rear wall. Luz gasped in surprise.
+Luz stepped inside the dark room and cast a simple light spell. The area around her lit up with a warm, soft light, and the pair ventured farther inside toward the rear wall. Luz gasped in surprise.
 
 "Ya see this? Imagine how we reacted when we found it. Not worth anything! What was the builder thinking???"
 
@@ -60,11 +60,11 @@ Luz saw what seemed to be a wall-to-wall bookshelf, empty of course. It did not 
 
 "Ya see that symbol at the top that looks like a crown? We like crowns. We like shiny things. Treasure. Anything valuable. We think this engraving might hold the key to some great treasure!"
 
-"May I have the torch?" Luz requested.
+"Mind if I inspect it more closely?" Luz requested.
 
-"Don't see why not - there isn't anything flammable left in here anyway. All those books are now considered loot, split among whichever goblins could get their hands on them first. At least they cleared the way for us." Bones handed the torch over to Luz, who took a closer look at the engraving.
+"Don't see why not. And since you're taller than a goblin, you don't even have to climb the shelves to get a better look at it. They're quite climbable now, considering they're empty. All the books were immediately looted, split among whichever goblins could get their hands on them first. At least they cleaned the room for us."
 
-"This is written in common. Have you read it?"
+Luz took a closer look at the engraving. "This is written in common. Have you read it?"
 
 "Whaddya mean 'read it'? Some 'intercultural expert' you are. Don't ya know that goblins can't read? Are you mocking us?"
 
